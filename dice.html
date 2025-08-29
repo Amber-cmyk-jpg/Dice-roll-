@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dice Roll Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Dice Game: First to 10 points</h1>
+
+    <div class="dice-container">
+      <div class="player">
+        <h2>Player 1</h2>
+        <img id="dice1" class="dice" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Dice-1-b.svg" alt="Dice 1">
+        <div class="score">Score: <span id="score1">0</span></div>
+    </div>
+    <div class="player">
+      <h2>Player 2</h2>
+      <img id="dice2" class="dice" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Dice-1-b.svg" alt="Dice 2">
+      <div class="score">Score: <span id="score2">0</span></div>
+          </div>
+  </div>
+  <button onclick="rollDice()">Roll Dice</button>
+  <button onclick="resetGame()">Reset Game</button>
+<p id="result"></p>
+
+<div id="celebration" class="hidden">
+  <div class="trophy">🏆</div>
+  <div class="balloons"></div>
+  <div class="stars"></div>
+</div>
+</div>
+  
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
